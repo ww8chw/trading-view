@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>榮景期指標戰情室 - 內嵌圖表版</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #1a252f;
+            margin-bottom: 10px;
+        }
+        p.subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-top: 4px solid #2980b9;
+            display: flex;
+            flex-direction: column;
+            height: 450px;
+        }
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #2c3e50;
+            font-size: 18px;
+        }
+        .notes {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 15px;
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 6px;
+            border-left: 3px solid #e74c3c;
+        }
+        .chart-container {
+            flex-grow: 1;
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📊 榮景期關鍵指標戰情室</h1>
+    <p class="subtitle">數據來源：FRED & TradingView | 每日自動更新</p>
+
+    <div class="grid">
+        
+        <div class="card">
+            <h3>1. 初領失業救濟金人數 (ICSA)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>持續創新低則榮景延續；若無法創低且明顯上翹 (U型確立)，衰退不遠。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:ICSA",
+                "interval": "W",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "hide_legend": false,
+                "save_image": false,
+                "container_id": "tv_chart_1"
+                });
+                </script>
+                <div id="tv_chart_1" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>2. 零售銷售 (RSAFS)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>零售銷售領先個人消費支出，出現疲態時需警戒榮景透支。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:RSAFS",
+                "interval": "M",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_2"
+                });
+                </script>
+                <div id="tv_chart_2" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>3. 密大消費者信心指數 (UMCSENT)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>若能夠再創新高，則美股高點尚可期。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:UMCSENT",
+                "interval": "M",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_3"
+                });
+                </script>
+                <div id="tv_chart_3" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>4. 耐久財新訂單 (DGORDER)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>經歷衝刺期 > 高原期 > 暴衝期。若出現第二波暴衝，高點不遠。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:DGORDER",
+                "interval": "M",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_4"
+                });
+                </script>
+                <div id="tv_chart_4" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>5. 總企業庫存 (BUSINV)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>每個景氣循環都會經歷三次明顯庫存增加（留意榮景期的第三波高點）。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:BUSINV",
+                "interval": "M",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_5"
+                });
+                </script>
+                <div id="tv_chart_5" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>6. 消費性違約率 - 信用卡 (DRCCLACBS)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>消費性貸款違約率若顯著上升，代表民間消費動能透支。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:DRCCLACBS",
+                "interval": "3M",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_6"
+                });
+                </script>
+                <div id="tv_chart_6" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>7. 企業貸款違約率 (DRBLACBS)</h3>
+            <div class="notes">
+                <strong>判斷：</strong>商業與工業貸款違約率上升，代表企業端資金出現裂痕，為衰退前兆。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "FRED:DRBLACBS",
+                "interval": "3M",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2",
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_7"
+                });
+                </script>
+                <div id="tv_chart_7" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 style="color: #e67e22;">8. 市場情緒：S&P 500 高於20日均線比例 (S5TW)</h3>
+            <div class="notes" style="border-left: 3px solid #e67e22;">
+                <strong>判斷：</strong>短線情緒指標。數值大於 80% 代表短線過熱，隨時可能回檔；跌破 20% 代表極度恐慌，榮景期中常是極佳買點。
+            </div>
+            <div class="chart-container">
+                <script type="text/javascript">
+                new TradingView.widget({
+                "autosize": true,
+                "symbol": "S5TW",
+                "interval": "D",
+                "timezone": "Asia/Taipei",
+                "theme": "light",
+                "style": "2", // 以折線圖顯示較為直觀
+                "locale": "zh-TW",
+                "enable_publishing": false,
+                "hide_top_toolbar": true,
+                "container_id": "tv_chart_8"
+                });
+                </script>
+                <div id="tv_chart_8" style="height:100%; width:100%;"></div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
