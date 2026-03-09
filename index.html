@@ -97,15 +97,15 @@
         </div>
 
         <div class="card">
-            <h3>2. 零售銷售 (RSAFS)</h3>
+            <h3>2. 實質零售銷售 (RRSFS)</h3>
             <div class="notes">
-                <strong>判斷：</strong>零售銷售領先個人消費支出，出現疲態時需警戒榮景透支。
+                <strong>判斷：</strong>剔除通膨後的真實消費力。出現疲態或斜率走平時，需警戒榮景透支。
             </div>
             <div class="chart-container">
                 <script type="text/javascript">
                 new TradingView.widget({
                 "autosize": true,
-                "symbol": "FRED:RSAFS",
+                "symbol": "FRED:RRSFS",
                 "interval": "M",
                 "timezone": "Asia/Taipei",
                 "theme": "light",
@@ -145,15 +145,15 @@
         </div>
 
         <div class="card">
-            <h3>4. 耐久財新訂單 (DGORDER)</h3>
+            <h3>4. 耐久財新訂單 - 不含運輸 (ADXTNO)</h3>
             <div class="notes">
-                <strong>判斷：</strong>經歷衝刺期 > 高原期 > 暴衝期。若出現第二波暴衝，高點不遠。
+                <strong>判斷：</strong>剔除波動大的航空器，看核心資本支出。若出現暴衝期，高點不遠。
             </div>
             <div class="chart-container">
                 <script type="text/javascript">
                 new TradingView.widget({
                 "autosize": true,
-                "symbol": "FRED:DGORDER",
+                "symbol": "FRED:ADXTNO",
                 "interval": "M",
                 "timezone": "Asia/Taipei",
                 "theme": "light",
@@ -171,7 +171,7 @@
         <div class="card">
             <h3>5. 總企業庫存 (BUSINV)</h3>
             <div class="notes">
-                <strong>判斷：</strong>每個景氣循環都會經歷三次明顯庫存增加（留意榮景期的第三波高點）。
+                <strong>判斷：</strong>需觀察斜率(年增率)的變化。留意榮景期第三波高點的急遽陡升。
             </div>
             <div class="chart-container">
                 <script type="text/javascript">
@@ -241,9 +241,9 @@
         </div>
 
         <div class="card">
-            <h3 style="color: #e67e22;">8. 市場情緒：S&P 500 高於20日均線比例 (S5TW)</h3>
+            <h3 style="color: #e67e22;">8. 標普500 高於20日均線比例 (S5TW)</h3>
             <div class="notes" style="border-left: 3px solid #e67e22;">
-                <strong>判斷：</strong>短線情緒指標。數值大於 80% 代表短線過熱，隨時可能回檔；跌破 20% 代表極度恐慌，榮景期中常是極佳買點。
+                <strong>判斷：</strong>數值>80%短線過熱，隨時可能回檔；跌破20%極度恐慌，榮景期中常是買點。
             </div>
             <div class="chart-container">
                 <script type="text/javascript">
@@ -253,7 +253,7 @@
                 "interval": "D",
                 "timezone": "Asia/Taipei",
                 "theme": "light",
-                "style": "2", // 以折線圖顯示較為直觀
+                "style": "2", 
                 "locale": "zh-TW",
                 "enable_publishing": false,
                 "hide_top_toolbar": true,
